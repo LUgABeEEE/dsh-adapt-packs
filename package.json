@@ -3,7 +3,7 @@
   "version": "0.3.8",
   "type": "module",
   "description": "Opt-in adaptation packs for the DSH mobile surface (a host-aware 44px touch floor, icon-button width, width reclaim, floating-widget clearance) plus a compatibility list of third-party plugins on a phone.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "list": "node tools/cli.mjs list",
     "check": "node tools/check-pack.mjs",
